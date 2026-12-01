@@ -1,28 +1,36 @@
 [
-  "Utorok (01.12.2026)",
+  "Streda (02.12.2026)",
   [
     [
       "0,25l Silný Hovädzí vývar z kostí /A:1,3,9",
       "1,00 €"
     ],
     [
-      "0,25l Frankfurtská polievka s párkom a zemiakmi /A:0",
+      "0,25l Sedliacka polievka so zemiakmi,slaninou a bravčovým mäsom,majorán /A:0",
       "1,00 €"
     ],
     [
-      "130g/200g Kurací rezeň v cuketovom cestíčku, zemiaková kaša /A:1,3,7",
+      "130g/200g Morčacie plátky so zeleninou, varené zemiaky, holandská omáčka/prírodná omáčka",
+      null
+    ],
+    [
+      "/A:3,7",
       "8,00 €"
     ],
     [
-      "130g/200g Kuracia pečienka na cibuľke, dusená ryža, kyslá uhorka /A:1",
+      "350g Lasagne bolognese s paradajkovou omáčkou /A:1,3,7",
+      "9,20 €"
+    ],
+    [
+      "350g Bravčové rizoto so zeleninou, struhaný syr, kyslá uhorka /A:7",
       "7,90 €"
     ],
     [
-      "130g/200g Grilovaná bravčová panenka,fazuľové lúsky, gratinované zemiaky /A:3,7",
-      "8,60 €"
+      "150g/200g Zapekaná cuketa so zeleninou a struhanym syrom,varené zemiaky, jogurtový dresing",
+      null
     ],
     [
-      "350g Penne s krémovou omáčkou zo sušených paradajok, parmezán, rukola /A:1,3,7",
+      "/A:7",
       "7,80 €"
     ],
     [
@@ -30,23 +38,23 @@
       "2,20 €"
     ],
     [
-      "Bravčové výpečky na cibuľke a čiernom pive /A: 0",
+      "Kuracie prsia v chimichuri marináde /A:0",
       null
     ],
     [
-      "Udon rezance so zeleninou a kuracím mäsom, kikoman omáčka,koriander /A:1,4,6,11",
+      "Tagliatelle s lososom, grilované cherry paradajky, parmezán /A:1,3,4,7",
       null
     ],
     [
-      "Batátový dhal so šošovicou a cícerom /A:0",
+      "Vyprážaná gouda /A:1,3,7",
       null
     ],
     [
-      "PIZZA: 400g Pizza salami /A:1,7",
+      "PIZZA: 400g Pizza Quattro formaggi /A:1,7",
       "10,70 €"
     ],
     [
-      "400g Pizza margherita /A:1,7",
+      "400g Pizza Margherita /A:1,7",
       "9,70 €"
     ]
   ]
