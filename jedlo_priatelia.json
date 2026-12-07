@@ -1,28 +1,28 @@
 [
-  "Pondelok (07.12.2026)",
+  "Utorok (08.12.2026)",
   [
     [
       "0,25l Silný Hovädzí vývar z kostí /A:1,3,9",
       "1,00 €"
     ],
     [
-      "0,25l Krúpková polievka s udenym mäsom,zeleninou a tymianom /A:1",
+      "0,25l Zemiakovo cesnaková polievka so slaninkou /A:0",
       "1,00 €"
     ],
     [
-      "130g/200g Kurací plátok so šunkou,broskynou a syrom, dusená ryža /A:1",
+      "130g/200g Gnocchi aglio olio peperoncino, kuracie plátky, rukola, parmezán /A:1,3,7,8",
       "8,00 €"
     ],
     [
-      "130g/200g Bravčové pliecko na znojemský spôsob,kolienka /A:1,3,7",
+      "130g/200g Bravčové pliecko na srbský spôsob,domáce halušky /A:1,3,7",
       "7,90 €"
     ],
     [
-      "130g/200g Bravčová panenka s nivovou omáčkou, hranolky/ryža /A:7",
-      "8,60 €"
+      "130g/200g Vykostené kuracie stehno v sladkokyslej omáčke, basmati ryža /A:4,6",
+      "7,90 €"
     ],
     [
-      "150g/200g Vegetariánske burito(ryža,avokádo,tofu zelenina) ,hranolky ,bylinkový dresing /A:1,6,7",
+      "150g/200 Zeleninová faširka, batatová kaša, listový šalát /A:7,9",
       "7,80 €"
     ],
     [
@@ -30,16 +30,24 @@
       "2,20 €"
     ],
     [
-      "Marinovaný azijsky bravčový bôčik /A:4,6,11",
+      "Morčacie stehno pečene na korenovej zelenine s tymianom /A:9",
       null
     ],
     [
-      "Kuracie prsia na paličke, demiglace omáčka /A:0",
+      "Kuracie supreme s pfeffer omáčkou s kvapkou smotany /A:7",
       null
     ],
     [
-      "Jarné rolky so zeleninou /A:1,9",
+      "Zapekaný baklažan s cous cous, zeleninkou a feta syrom /A:1,7",
       null
+    ],
+    [
+      "PIZZA: 400g Pizza Cardinale /A:1,7",
+      "10,70 €"
+    ],
+    [
+      "400g Pizza Margherita /A:1,7",
+      "9,70 €"
     ]
   ]
 ]
