@@ -1,28 +1,32 @@
 [
-  "Piatok (11.12.2026)",
+  "Pondelok (14.12.2026)",
   [
     [
       "0,25l Silný Hovädzí vývar z kostí /A:1,3,9",
       "1,00 €"
     ],
     [
-      "0,25l Držková so zemiakmi a majoránom /A:1",
+      "0,25l Zemiaková krémová polievka so slaninou /A:7",
       "1,00 €"
     ],
     [
-      "130g/200g Kuracie kung pao s arašidami, dusená ryža /A:4,5,6,11",
+      "130g/200g Bravčový steak so šunkou a cheddarom, dusená ryža /A:7",
       "7,90 €"
     ],
     [
-      "130g/200g Treska zapečená s paradajkou a mozzarelou ,varené zemiaky /A:4,7",
+      "130g/200g Gnocchi s pestom a grilovanou cuketou, olivy, kuracie plátky, rukola, parmezán",
+      null
+    ],
+    [
+      "/A:1,3,7,8",
+      "8,00 €"
+    ],
+    [
+      "350g Bavorské knedlíky na kyslej kapuste, kyslá smotana /A:1,3,7",
       "7,90 €"
     ],
     [
-      "130g/200g Plnená paprika v paradajkovej omáčke, domáca varená knedla /A:1,3,7",
-      "7,90 €"
-    ],
-    [
-      "350g Parené buchty plnené so slivkovým lekvárom, mak s cukrom, maslo /A:1,3,7",
+      "350g Penne s hribovou omáčkou, rukola, parmezán /A:1,3,7",
       "7,80 €"
     ],
     [
@@ -30,19 +34,15 @@
       "2,20 €"
     ],
     [
-      "Strapačky s kyslou kaustou /A:1,3,7",
+      "Kuracie garam masala /A:0",
       null
     ],
     [
-      "Kuracie prsia na prírodno /A:0",
+      "Mäsové guličky s demi glace omáčkou /A:1,3",
       null
     ],
     [
-      "Pečený bravčový bôčik /A:4,6,11",
-      null
-    ],
-    [
-      "Lasagne s farebnou zeleninkou /A:1,3,7",
+      "Vypražané mozzarellové tyčinky /A:1,3,7",
       null
     ]
   ]
